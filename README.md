@@ -25,6 +25,17 @@ One small agent answers "What time is it in Tokyo and Paris?", built two ways:
 | `call_runtime.py` | Calls the deployed runtime from an app with the InvokeAgentRuntime API |
 | `runtime_policy.json` | Inline IAM policy for the runtime role (put in your own IDs) |
 
+## Set up your laptop
+
+The scripts need `boto3` and AWS credentials (`aws configure`). Use a virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install boto3
+python3 call_bedrock.py
+```
+
 ## Build the Lambda zip
 
 ```bash
