@@ -27,12 +27,10 @@ One small agent answers "What time is it in Tokyo and Paris?", built two ways:
 
 ## Set up your laptop
 
-The scripts need `boto3` and AWS credentials (`aws configure`). Use a virtual environment:
+The scripts need `boto3` and AWS credentials (`aws configure`). Install boto3 for the same Python that runs the scripts:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install boto3
+python3 -m pip install boto3
 python3 call_bedrock.py
 ```
 
