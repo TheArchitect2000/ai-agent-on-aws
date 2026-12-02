@@ -1,0 +1,10 @@
+*.pptx
+*.zip
+.env
+.venv/
+venv/
+__pycache__/
+agent_pkg/
+tzdata/
+tzdata-*.dist-info/
+.DS_Store

@@ -1,0 +1,4 @@
+bedrock-agentcore
+mcp<2
+httpx
+boto3

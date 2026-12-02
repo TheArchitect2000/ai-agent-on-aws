@@ -1,0 +1,15 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": ["bedrock-agentcore:CreateEvent", "bedrock-agentcore:ListEvents"],
+      "Resource": "arn:aws:bedrock-agentcore:<region>:<account-id>:memory/<your-memory-id>"
+    },
+    {
+      "Effect": "Allow",
+      "Action": "bedrock-agentcore:InvokeGateway",
+      "Resource": "arn:aws:bedrock-agentcore:<region>:<account-id>:gateway/<your-gateway-id>"
+    }
+  ]
+}

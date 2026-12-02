@@ -1,0 +1,11 @@
+[
+  {
+    "name": "get_time",
+    "description": "Get the current time in a time zone, e.g. Asia/Tokyo.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {"timezone": {"type": "string"}},
+      "required": ["timezone"]
+    }
+  }
+]
