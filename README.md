@@ -21,6 +21,7 @@ One small agent answers "What time is it in Tokyo and Paris?", built two ways:
 | `time_tool_schema.json` | The tool schema for the AgentCore Gateway target |
 | `main_AgentCore.py` | Method 2: the same agent on AgentCore (Memory + Gateway + Runtime) |
 | `requirements_AgentCore.txt` | Packages for the AgentCore zip |
+| `call_runtime.py` | Calls the deployed runtime from an app with the InvokeAgentRuntime API |
 | `runtime_policy.json` | Inline IAM policy for the runtime role (put in your own IDs) |
 
 ## Build the Lambda zip
@@ -54,6 +55,12 @@ rm -rf agent_pkg
 ```
 
 Upload `agent.zip` in the console (Agents → Deploy your code), entry point `main.py`, and set the environment variables `MEMORY_ID` and `GATEWAY_URL`.
+
+Then call it from code, as an app would:
+
+```bash
+python3 call_runtime.py
+```
 
 ## Clean up
 
