@@ -17,6 +17,7 @@ One small agent answers "What time is it in Tokyo and Paris?", built two ways:
 |---|---|
 | `CS446_AI_Agent_On_AWS.pdf` | The slides |
 | `call_bedrock.py` | Part 1: one call to an LLM on Bedrock (Converse API) |
+| `dynamo_chat.py` | Part 2: a chat with memory in DynamoDB |
 | `time_lambda_tool.py` | The tool: a Lambda function that returns the time in a time zone |
 | `time_agent.py` | Method 1: the whole self-built agent (Bedrock + DynamoDB + Lambda) |
 | `time_tool_schema.json` | The tool schema for the AgentCore Gateway target |
